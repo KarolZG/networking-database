@@ -32,7 +32,7 @@ In this section you should answer the following questions:
 
 ### Relationships
 
-![Networking Database Entity Relationship Diagram](FILENAME)
+![Networking Database Entity Relationship Diagram]('Networking Database ERD.png')
 
 In this section you should include your entity relationship diagram and describe the relationships between the entities in your database.
 
