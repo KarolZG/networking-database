@@ -2,7 +2,7 @@
 
 By Karol Zuzda
 
-Video overview: <URL HERE>
+Video overview: <https://youtu.be/VQWbDnO17bk>
 
 ## 📋 Scope
 
