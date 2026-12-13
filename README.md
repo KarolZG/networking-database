@@ -2,7 +2,7 @@
 
 By Karol Zuzda
 
-Video overview: <https://youtu.be/VQWbDnO17bk>
+Video overview: [YouTube](https://youtu.be/VQWbDnO17bk "Networking Database Demo")
 
 ## 📋 Scope
 
