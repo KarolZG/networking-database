@@ -107,27 +107,39 @@ Other relationships are formed on _zero-to-many_ base as we can add zero hobbies
 _*Many-to-many relationships*_
 1. *Person-to-person*
     * acquaintances: two person ids are forming the primary key of this relationships, and the entry order doesn't matter
-    * relatives: two person ids are the primary key of this relationships. In this case insertion order matters as __person_id_a__ is the main person, and the one identified with __id_b__ a relative. Additionaly field relation describes the relation of __person_b__ to __person_a__.
+    * relatives: two person ids are the primary key of this relationships. In this case insertion order matters as __person_id_a__ is the main person, and the one identified with __person_id_b__ a relative. Additionaly _relation_ field describes the relation of __person_b__ to __person_a__.
 
-2. *Person-to-company* - identified by the unique combination of __person_id__ and __company_id__. Additionaly role field indicates what position a person holds a the specific company.
+2. *Person-to-company* - identified by the unique combination of __person_id__ and __company_id__. Additionaly _role_ field indicates what position a person holds a the specific company.
 
-3. *Person-to-property* - identified by the unique combination of __person_id__ and __property_id__. Additionaly home flag indicates whether a specific estate is a home of a person: 1 being the default value and indicating home, 0 - other property.
+3. *Person-to-property* - identified by the unique combination of __person_id__ and __property_id__. Additionaly _home_ flag indicates whether a specific estate is a home of a person: 1 being the default value and indicating home, 0 - other property.
 
 4. *Person-to-hobby* - identified by the unique combination of __person_id__ and __hobby_id__.
 
-5. *Person-to-language* - identified by the unique combination of __person_id__ and __language_id__. Additionally level text field indicates the speaker level according to CEFR standard, e.g. C2.
+5. *Person-to-language* - identified by the unique combination of __person_id__ and __language_id__. Additionally _level_ text field indicates the speaker level according to CEFR standard, e.g. C2.
 
-6. *Person-to-skill* - identified by the unique combination of __person_id__ and __skill_id__. Additionally level text field indicates the level user handles a specific skill. Three permitted options are: _beginner, intermediate and advanced_.
+6. *Person-to-skill* - identified by the unique combination of __person_id__ and __skill_id__. Additionally _level_ text field indicates the level user handles a specific skill. Three permitted options are: _beginner, intermediate and advanced_.
 
 ## ⏱️ Optimizations
 
-In this section you should answer the following questions:
+**Views**
+1. __connections_info__ - quick and frequently used overview only the existing connection, without their relatives
+2. __met_before_2026__ -  lists only the first name, last name and the year met before a certain threshold, e.g. 2026 to refresh memory
+3. __people_skills_sorted_by_proficiency__ - people identified by their first and last names, listed with skills and their proficiency at it - sorted by this proficiency to quickly identify outblinkers or experts for the future projects
+4. __english_native_speakers__ - list of English (or any other language) native speakers for projects, personal communication or language learning / communication support
 
-* Which optimizations (e.g., indexes, views) did you create? Why?
+**Indexes**
+1. __search_person_by_first_and_last_name__ - used in many queries to find a specific person attributes
+2. __search_people_by_deleted_and_relative_status__ - main person entity flags frequently used for filtering
+3. __search_relatives_by_person_id__ - used in relatives search
+4. __search_properties_by_home_status__ - used as a flag for in person-property relationship
+5. __query_languages_based_on_level__ - used to faster find the people with a specificed language skills
 
 ## 🛑 Limitations
 
-In this section you should answer the following questions:
+This database has been designed as small, private project for providing networking context. It's not a product ready for distribution or usage by multiple people as there's no access control or privacy mechanisms in place. Data entered should be sweet, short, include general information and no data that wouldn't be posted e.g. on social media.
 
-* What are the limitations of your design?
-* What might your database not be able to represent very well?
+Further limitations:
+    - lack of possibility to add and manage files
+    - lack of history tracking, e.g. multiple events atteneded, companies worked at before
+    - only the entities provided can be maintained - university, courses or trips taken aren't included / can be only mentioned in _notes_ property of _person_ entity 
+    - although there's a possibility to indicate who knows who, the relationships between people inside of the database are lacking depth
