@@ -128,18 +128,18 @@ _*Many-to-many relationships*_
 4. __english_native_speakers__ - list of English (or any other language) native speakers for projects, personal communication or language learning / communication support
 
 **Indexes**
-1. __search_person_by_first_and_last_name__ - used in many queries to find a specific person attributes
+1. __search_person_by_first_and_last_name__ - used in multiple queries to find a specific person attributes
 2. __search_people_by_deleted_and_relative_status__ - main person entity flags frequently used for filtering
 3. __search_relatives_by_person_id__ - used in relatives search
 4. __search_properties_by_home_status__ - used as a flag for in person-property relationship
-5. __query_languages_based_on_level__ - used to faster find the people with a specificed language skills
+5. __query_languages_based_on_level__ - used to find the people with a specificed language skills more efficiently
 
 ## 🛑 Limitations
 
 This database has been designed as small, private project for providing networking context. It's not a product ready for distribution or usage by multiple people as there's no access control or privacy mechanisms in place. Data entered should be sweet, short, include general information and no data that wouldn't be posted e.g. on social media.
 
 Further limitations:
-- lack of possibility to add and manage files
+- lack of possibility to add and manage files, e.g. common pictures
 - lack of history tracking, e.g. multiple events atteneded, companies worked at before
 - only the entities provided can be maintained - university, courses or trips taken aren't included / can be only mentioned in _notes_ property of _person_ entity 
 - although there's a possibility to indicate who knows who, the relationships between people inside of the database are lacking depth
