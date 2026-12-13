@@ -143,3 +143,4 @@ Further limitations:
 - lack of history tracking, e.g. multiple events atteneded, companies worked at before
 - only the entities provided can be maintained - university, courses or trips taken aren't included / can be only mentioned in _notes_ property of _person_ entity 
 - although there's a possibility to indicate who knows who, the relationships between people inside of the database are lacking depth
+- _property_ entities may be cumbersome to indentify uniquely as the database grows and checking the id before inserting values to __person_properties__ may be required
