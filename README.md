@@ -98,7 +98,26 @@ Entities representend in the database. The obligatory fields are mentioned expli
 
 ![Networking Database Entity Relationship Diagram](Networking%20Database%20ERD.png)
 
-In this section you should include your entity relationship diagram and describe the relationships between the entities in your database.
+*Relationships between the entities* - almost all entities in the database are forming many-to-many relationship with each other.
+
+*_Exception_: person-to-event* where there's _one to zero or one_ relationship between a person and event - as we can optionally indicate the event we have met a certain individual at - at _one to one to one or many_ - if we create the event in the database, it's because we have met there at least one person (or more). The relationship is created by providing the foreign key _met at_ in the person entity.
+
+Other relationships are formed on _zero-to-many_ base as we can add zero hobbies, skills, companies or as many as we wish to. Again the exception is language, where we should specify at least one, as a person speaks at least one language.
+
+_*Many-to-many relationships*_
+1. *Person-to-person*
+    * acquaintances: two person ids are forming the primary key of this relationships, and the entry order doesn't matter
+    * relatives: two person ids are the primary key of this relationships. In this case insertion order matters as __person_id_a__ is the main person, and the one identified with __id_b__ a relative. Additionaly field relation describes the relation of __person_b__ to __person_a__.
+
+2. *Person-to-company* - identified by the unique combination of __person_id__ and __company_id__. Additionaly role field indicates what position a person holds a the specific company.
+
+3. *Person-to-property* - identified by the unique combination of __person_id__ and __property_id__. Additionaly home flag indicates whether a specific estate is a home of a person: 1 being the default value and indicating home, 0 - other property.
+
+4. *Person-to-hobby* - identified by the unique combination of __person_id__ and __hobby_id__.
+
+5. *Person-to-language* - identified by the unique combination of __person_id__ and __language_id__. Additionally level text field indicates the speaker level according to CEFR standard, e.g. C2.
+
+6. *Person-to-skill* - identified by the unique combination of __person_id__ and __skill_id__. Additionally level text field indicates the level user handles a specific skill. Three permitted options are: _beginner, intermediate and advanced_.
 
 ## ⏱️ Optimizations
 
