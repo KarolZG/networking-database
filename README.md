@@ -139,7 +139,7 @@ _*Many-to-many relationships*_
 This database has been designed as small, private project for providing networking context. It's not a product ready for distribution or usage by multiple people as there's no access control or privacy mechanisms in place. Data entered should be sweet, short, include general information and no data that wouldn't be posted e.g. on social media.
 
 Further limitations:
-    - lack of possibility to add and manage files
-    - lack of history tracking, e.g. multiple events atteneded, companies worked at before
-    - only the entities provided can be maintained - university, courses or trips taken aren't included / can be only mentioned in _notes_ property of _person_ entity 
-    - although there's a possibility to indicate who knows who, the relationships between people inside of the database are lacking depth
+- lack of possibility to add and manage files
+- lack of history tracking, e.g. multiple events atteneded, companies worked at before
+- only the entities provided can be maintained - university, courses or trips taken aren't included / can be only mentioned in _notes_ property of _person_ entity 
+- although there's a possibility to indicate who knows who, the relationships between people inside of the database are lacking depth
