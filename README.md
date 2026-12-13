@@ -4,22 +4,31 @@ By Karol Zuzda
 
 Video overview: <URL HERE>
 
-## Scope
+## 📋 Scope
 
-In this section you should answer the following questions:
+The purpose of this database is to track the ever-growing list of contacts and provide the necessary context to the people we've met. It's designed as a private tool 🔧 to extend our memory 🧠 and to save the essential facts 📋 about the person, such as:
+1. Person details: first name, last name, birthday, notes
+2. Acquaintances: who does this person know from the pool already exisiting in the database
+3. Relatives: short mention with a relation to the person
+4. Events: in what circumstances did we meet this person
+5. Companies: essential information plus the role a person fullfils at the company(ies)
+6. Properties: where do they live and their home specficiation
+7. Languages and skills: skills with a category; both with a specificed level
+8. Hobbies: list of hobbies - extremelly helpful for gift ideas 🎁
 
-* What is the purpose of your database?
-* Which people, places, things, etc. are you including in the scope of your database?
-* Which people, places, things, etc. are *outside* the scope of your database?
+Outside of scope of this database is:
+* saving history: former employers, all events attended, etc.
+* tracking of education history
+* tracking of any information we couldn't gather at the cocktail party - medical records, lawsuits, etc.
 
-## Functional Requirements
+## ✅ Functional Requirements
 
 In this section you should answer the following questions:
 
 * What should a user be able to do with your database?
 * What's beyond the scope of what a user should be able to do with your database?
 
-## Representation
+## 🫂 Representation
 
 ### Entities
 
@@ -36,13 +45,13 @@ In this section you should answer the following questions:
 
 In this section you should include your entity relationship diagram and describe the relationships between the entities in your database.
 
-## Optimizations
+## ⏱️ Optimizations
 
 In this section you should answer the following questions:
 
 * Which optimizations (e.g., indexes, views) did you create? Why?
 
-## Limitations
+## 🛑 Limitations
 
 In this section you should answer the following questions:
 
