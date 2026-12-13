@@ -17,17 +17,31 @@ The purpose of this database is to track the ever-growing list of contacts and p
 8. Hobbies: list of hobbies - extremelly helpful for gift ideas 🎁
 
 Outside of scope of this database is:
-* saving history: former employers, all events attended, etc.
-* tracking of education history
-* tracking of any information we couldn't gather at the cocktail party - medical records, lawsuits, etc.
+- saving history: former employers, all events attended, etc.
+- tracking of education history
+- tracking of any information we couldn't gather at the cocktail party - medical records, lawsuits, etc.
 
 ## ✅ Functional Requirements
 
-In this section you should answer the following questions:
+By using this database user should be able to write down the most necessary information about the person they've met to be able to relate them later. When querying the records they should easily find:
+* specific language speakers
+* people with skills developed in certain areas of interest
+* people living in specific region or having a property there
+* people working at the specific company
+* people we have met at the specific event
+* hobbies, event, notes that could help us with a recap on who is this person, how did we meet them and what should we pay attention to during our next encounter
+* relatives if we're really close with that person
+* birthdays
+* social stars ⭐ - the most well connected people
+* **Insert, Update, Select and Delete records of their choice**
+* **perform soft deletion of people added**
 
-* What should a user be able to do with your database?
-* What's beyond the scope of what a user should be able to do with your database?
-
+User can't achieve following outputs using this database: 
+- easily delete the people records as they form the cornerstone of the database - soft deletion available instead
+- adding entities other than provied without modifying the database - key information can be written in notes property of a person entity
+- adding multitple events attended by a person - only the one we have met them (optional) by design
+- provide more detailed information about the entities other then the person - no free fields available
+ 
 ## 🫂 Representation
 
 ### Entities
