@@ -33,8 +33,8 @@ By using this database user should be able to write down the most necessary info
 * relatives if we're really close with that person
 * birthdays
 * social stars ⭐ - the most well connected people
-> **Insert, Update, Select and Delete records of their choice**
-> **perform soft deletion of people added**
+* **Insert, Update, Select and Delete records of their choice**
+* **perform soft deletion of people added**
 
 User can't achieve following outputs using this database: 
 - easily delete the people records as they form the cornerstone of the database - soft deletion available instead
